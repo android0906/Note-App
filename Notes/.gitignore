@@ -1,0 +1,54 @@
+# Built artifacts
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.idea/runConfigurations/
+
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/modules.xml
+.idea/deploymentTargetSelector.xml
+.idea/kotlinc.xml
+
+# Local configuration file
+local.properties
+
+# Log faylları
+*.log
+
+# NDL/C++ lokal cache
+.externalNativeBuild/
+.cxx/
+
+.DS_Store
+Thumbs.db
+
+# Android Studio Captures
+captures/

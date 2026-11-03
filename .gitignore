@@ -1,0 +1,40 @@
+# Build outputs, dependencies and caches
+node_modules/
+.gradle/
+.kotlin/
+build/
+dist/
+coverage/
+.cache/
+*.apk
+*.aab
+*.aar
+*.class
+*.dex
+
+# Local IDE and Android SDK settings
+.idea/
+.vscode/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# Local environment, credentials and signing
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# OS metadata and temporary files
+.DS_Store
+__MACOSX/
+*.log
+*.tmp
+*.swp
+*~
