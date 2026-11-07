@@ -1,0 +1,15 @@
+import { Router } from "express";
+import { authenticate } from "../../middleware/auth.middleware";
+import { validateBody } from "../../middleware/validate";
+import { asyncHandler } from "../../utils/async-handler";
+import * as controller from "./note.controller";
+import { createNoteSchema, deleteNoteSchema, updateNoteSchema } from "./note.schemas";
+const router = Router();
+router.use(authenticate);
+router.get("/sync", asyncHandler(controller.sync));
+router.get("/", asyncHandler(controller.list));
+router.post("/", validateBody(createNoteSchema), asyncHandler(controller.create));
+router.get("/:id", asyncHandler(controller.getOne));
+router.patch("/:id", validateBody(updateNoteSchema), asyncHandler(controller.update));
+router.delete("/:id", validateBody(deleteNoteSchema), asyncHandler(controller.remove));
+export default router;
