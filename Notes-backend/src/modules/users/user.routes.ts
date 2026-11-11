@@ -1,0 +1,16 @@
+import { Router } from "express";
+import { authenticate } from "../../middleware/auth.middleware";
+import { asyncHandler } from "../../utils/async-handler";
+import * as avatar from "./user-avatar.controller";
+import * as controller from "./user.controller";
+import { getStyle, putStyle } from "../user-style/user-style.controller";
+const router = Router();
+router.use(authenticate);
+router.get("/me/style", asyncHandler(getStyle));
+router.put("/me/style", asyncHandler(putStyle));
+router.get("/me", asyncHandler(controller.getMe));
+router.get("/me/avatar", asyncHandler(avatar.getAvatar));
+router.put("/me/avatar", avatar.readAvatarUpload, asyncHandler(avatar.putAvatar));
+router.patch("/me", controller.updateMeValidated);
+router.patch("/me/password", controller.changePasswordValidated);
+export default router;

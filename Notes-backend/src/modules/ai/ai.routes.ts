@@ -1,0 +1,14 @@
+import { Router } from "express";
+import { rateLimit } from "express-rate-limit";
+import { authenticate } from "../../middleware/auth.middleware";
+import { validateBody } from "../../middleware/validate";
+import { asyncHandler } from "../../utils/async-handler";
+import * as controller from "./ai.controller";
+import { aiTextSchema } from "./ai.schemas";
+const router = Router();
+const limiter = rateLimit({ windowMs: 60000, limit: 10, standardHeaders: "draft-7", legacyHeaders: false });
+router.use(authenticate);
+router.get("/models", controller.getModels);
+router.post("/summarize", limiter, validateBody(aiTextSchema), asyncHandler(controller.summarize));
+router.post("/continue", limiter, validateBody(aiTextSchema), asyncHandler(controller.continueText));
+export default router;
