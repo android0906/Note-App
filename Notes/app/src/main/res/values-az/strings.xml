@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== General ===== -->
+    <string name="app_name">Qeyd Tətbiqi</string>
+
+    <!-- ===== Auth Validation Errors ===== -->
+    <string name="error_invalid_credentials">Şifrə və ya email yanlışdır</string>
+    <string name="error_email_exists">Bu email artıq qeydiyyatdan keçib</string>
+    <string name="error_empty_username">İstifadəçi adı boş ola bilməz</string>
+    <string name="error_invalid_username">Ad 1–80 simvoldan ibarət olmalıdır.</string>
+    <string name="error_empty_email">Email boş ola bilməz</string>
+    <string name="error_invalid_email">Düzgün email daxil edin</string>
+    <string name="error_empty_password">Şifrə boş ola bilməz</string>
+    <string name="error_invalid_password">Şifrə 8–128 simvoldan ibarət olmalı, böyük və kiçik latın hərfi, rəqəm və xüsusi simvol ehtiva etməlidir. Boşluq olmaz.</string>
+    <string name="error_empty_confirm_password">Şifrəni təkrar daxil edin</string>
+    <string name="error_passwords_not_match">Şifrələr uyğun gəlmir</string>
+
+    <!-- ===== Note Detail ===== -->
+    <string name="cd_delete">Qeydi sil</string>
+
+    <string name="note_untitled">Adsız</string>
+    <string name="note_delete_title">Qeyd silinsin?</string>
+    <string name="note_delete_message">«%1$s» qeydi bərpa olunmamaq şərtilə silinəcək.</string>
+    <string name="note_delete_cancel">Ləğv et</string>
+    <string name="note_delete_confirm">Sil</string>
+    <string name="note_delete_error">Qeydi silmək mümkün olmadı.</string>
+    <string name="note_ai_proposal_title">Süni intellekt təklifi</string>
+    <string name="note_ai_proposal_subtitle">Qeyd variantı:</string>
+    <string name="note_ai_accept">Qəbul et</string>
+    <string name="note_ai_reject">Rədd et</string>
+    <string name="note_ai_empty_input">Emal etmək üçün qeyd mətni daxil edin</string>
+    <string name="note_ai_input_too_long">Qeyd mətni 100 000 simvoldan uzundur</string>
+    <string name="note_ai_stale">Qeyd dəyişib. Süni intellekt sorğusunu təkrarlayın</string>
+    <string name="note_ai_invalid_result">Server etibarsız nəticə qaytardı</string>
+    <string name="note_ai_failed">Qeydi emal etmək mümkün olmadı</string>
+
+    <string name="note_tags_filter_label">Filtr:</string>
+    <string name="note_tags_show_filters">Teq filtrlərini göstər</string>
+    <string name="note_tags_hide_filters">Teq filtrlərini gizlət</string>
+    <string name="note_tags_reset">Sıfırla</string>
+    <string name="note_tags_remove">%1$s teqini filtrdən çıxar</string>
+    <string name="note_tags_add_title">Teq əlavə et</string>
+    <string name="note_tags_add_subtitle">Qeydləri filtrləmək üçün teq daxil edin</string>
+    <string name="note_tags_name">Teqin adı</string>
+    <string name="note_tags_cancel">Ləğv et</string>
+    <string name="note_tags_add_confirm">Əlavə et</string>
+    <string name="note_tags_duplicate">Bu teq artıq seçilib</string>
+    <string name="note_tags_invalid">Hərf, rəqəm və ya alt xətdən ibarət bir teq daxil edin</string>
+    <string name="note_tags_no_results">Qeydlər tapılmadı</string>
+    <string name="note_tags_no_results_hint">Filtrləri dəyişin və ya sıfırlayın</string>
+</resources>

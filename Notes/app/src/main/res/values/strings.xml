@@ -1,0 +1,98 @@
+<resources>
+    <!-- ===== General ===== -->
+    <string name="app_name">Note App</string>
+    <string name="auth_signing_in">Вход…</string>
+    <string name="auth_registering">Создание аккаунта…</string>
+    <string name="auth_registered">Аккаунт создан. Теперь войдите.</string>
+    <string name="error_auth_validation">Проверьте введённые данные.</string>
+    <string name="error_auth_server">Сервер временно недоступен. Попробуйте позже.</string>
+    <string name="error_auth_unknown">Ошибка. Попробуйте ещё раз.</string>
+    <string name="error_auth_no_internet">Нет подключения к интернету.</string>
+    <string name="error_auth_rate_limit">Слишком много попыток. Попробуйте позже.</string>
+
+    <!-- ===== Auth Validation Errors ===== -->
+    <string name="error_invalid_credentials">Неверный Email или пароль.</string>
+    <string name="error_email_exists">Этот Email уже зарегистрирован.</string>
+    <string name="error_empty_username">Введите имя.</string>
+    <string name="error_invalid_username">Имя должно содержать от 1 до 80 символов.</string>
+    <string name="error_empty_email">Введите Email.</string>
+    <string name="error_invalid_email">Проверьте адрес Email.</string>
+    <string name="error_empty_password">Введите пароль.</string>
+    <string name="error_invalid_password" formatted="false">Пароль: 8–128 символов, строчная и заглавная латинские буквы, цифра и спецсимвол из @#$%^&amp;+=!, без пробелов.</string>
+    <string name="error_empty_confirm_password">Повторите пароль.</string>
+    <string name="error_passwords_not_match">Пароли не совпадают.</string>
+
+    <!-- ===== Note Detail ===== -->
+    <string name="note_action_append">Дописать</string>
+    <string name="note_action_summarize">Сделать конспект</string>
+    <string name="note_format_bold">Жирный текст</string>
+    <string name="note_format_heading">Заголовок абзаца</string>
+    <string name="note_format_bulleted">Маркированный список</string>
+    <string name="note_format_numbered">Нумерованный список</string>
+    <string name="cd_delete">Удалить заметку</string>
+
+    <!-- ===== Profile ===== -->
+    <string name="profile_name_unavailable">Пользователь</string>
+    <string name="profile_email_unavailable">Email недоступен</string>
+    <string name="profile_edit">Редактировать профиль</string>
+    <string name="profile_name">Имя</string>
+    <string name="profile_email">Электронная почта</string>
+    <string name="profile_confirm_title">Сохранить изменения?</string>
+    <string name="profile_confirm_message">Вы изменили данные профиля. Хотите их сохранить?</string>
+    <string name="profile_confirm_yes">Да</string>
+    <string name="profile_confirm_no">Нет</string>
+    <string name="profile_saving">Сохранение профиля…</string>
+    <string name="profile_save_unauthorized">Не удалось подтвердить сессию. Проверьте подключение и повторите попытку.</string>
+    <string name="profile_save_error">Не удалось сохранить профиль. Попробуйте ещё раз.</string>
+    <string name="profile_models_title">Выбор модели</string>
+    <string name="profile_models_error">Не удалось получить список моделей с сервера.</string>
+    <string name="profile_models_retry">Повторить</string>
+
+    <string name="profile_avatar_uploading">Загрузка фотографии…</string>
+    <string name="profile_avatar_too_large">Фотография слишком большая. Выберите изображение меньшего размера.</string>
+    <string name="profile_avatar_invalid">Не удалось прочитать фотографию. Выберите другое изображение.</string>
+    <string name="profile_avatar_offline">Нет связи с сервером. Попробуйте загрузить фотографию позже.</string>
+    <string name="profile_avatar_upload_error">Не удалось сохранить фотографию. Попробуйте ещё раз.</string>
+    <string name="profile_logging_out">Выход…</string>
+    <string name="profile_logout_error">Не удалось завершить выход из аккаунта.</string>
+
+    <string name="note_untitled">Без названия</string>
+    <string name="note_delete_title">Удалить заметку?</string>
+    <string name="note_delete_message">Заметка «%1$s» будет удалена без возможности восстановления.</string>
+    <string name="note_delete_cancel">Отмена</string>
+    <string name="note_delete_confirm">Удалить</string>
+    <string name="note_delete_error">Не удалось удалить заметку.</string>
+    <string name="note_ai_proposal_title">Предложение ИИ</string>
+    <string name="note_ai_proposal_subtitle">Вариант заметки:</string>
+    <string name="note_ai_accept">Принять</string>
+    <string name="note_ai_reject">Отклонить</string>
+    <string name="note_ai_empty_input">Введите текст заметки для обработки</string>
+    <string name="note_ai_input_too_long">Текст заметки превышает 100 000 символов</string>
+    <string name="note_ai_stale">Заметка изменилась во время обработки. Запустите ИИ ещё раз</string>
+    <string name="note_ai_invalid_result">Сервер вернул некорректный результат обработки</string>
+    <string name="note_ai_failed">Не удалось обработать заметку</string>
+
+    <string name="note_tags_filter_label">Фильтр:</string>
+    <string name="note_tags_show_filters">Показать фильтры по тегам</string>
+    <string name="note_tags_hide_filters">Скрыть фильтры по тегам</string>
+    <string name="note_tags_reset">Сбросить</string>
+    <string name="note_tags_remove">Убрать %1$s из фильтра</string>
+    <string name="note_tags_add_title">Добавить тег</string>
+    <string name="note_tags_add_subtitle">Введите тег для фильтрации заметок</string>
+    <string name="note_tags_name">Название тега</string>
+    <string name="note_tags_cancel">Отмена</string>
+    <string name="note_tags_add_confirm">Добавить</string>
+    <string name="note_tags_duplicate">Этот тег уже выбран</string>
+    <string name="note_tags_invalid">Введите один тег из букв, цифр или знаков подчёркивания</string>
+    <string name="note_tags_no_results">Заметки не найдены</string>
+    <string name="note_tags_no_results_hint">Попробуйте изменить или сбросить фильтры</string>
+    <string name="editor_back">Назад</string>
+    <string name="editor_loading">Загрузка...</string>
+    <string name="editor_saving">Сохранение...</string>
+    <string name="editor_saved">Сохранено</string>
+    <string name="editor_unsaved">Есть изменения</string>
+    <string name="editor_save_error">Ошибка сохранения</string>
+    <string name="user_style_title">Стиль пользователя</string>
+    <string name="user_style_placeholder">Стиль пользователя сформируется автоматически при использовании ИИ. Вы также можете самостоятельно добавить инструкции.</string>
+    <string name="user_style_limit">Максимальная длина — %1$d символов</string>
+</resources>

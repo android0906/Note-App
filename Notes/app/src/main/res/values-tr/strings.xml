@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== General ===== -->
+    <string name="app_name">Not Uygulaması</string>
+
+    <!-- ===== Auth Validation Errors ===== -->
+    <string name="error_invalid_credentials">E-posta veya şifre yanlış</string>
+    <string name="error_email_exists">Bu e-posta zaten kayıtlı</string>
+    <string name="error_empty_username">Kullanıcı adı boş olamaz</string>
+    <string name="error_invalid_username">Ad 1–80 karakter olmalıdır.</string>
+    <string name="error_empty_email">E-posta boş olamaz</string>
+    <string name="error_invalid_email">Geçerli bir e-posta girin</string>
+    <string name="error_empty_password">Şifre boş olamaz</string>
+    <string name="error_invalid_password">Parola 8–128 karakter olmalı ve boşluk içermemelidir. Büyük ve küçük Latin harfleri, rakam ve özel karakter kullanın.</string>
+    <string name="error_empty_confirm_password">Lütfen şifrenizi tekrar girin</string>
+    <string name="error_passwords_not_match">Şifreler uyuşmuyor</string>
+
+    <!-- ===== Note Detail ===== -->
+    <string name="cd_delete">Notu sil</string>
+
+    <string name="note_untitled">Başlıksız</string>
+    <string name="note_delete_title">Not silinsin mi?</string>
+    <string name="note_delete_message">«%1$s» notu geri alınamayacak şekilde silinecek.</string>
+    <string name="note_delete_cancel">İptal</string>
+    <string name="note_delete_confirm">Sil</string>
+    <string name="note_delete_error">Not silinemedi.</string>
+    <string name="note_ai_proposal_title">Yapay zekâ önerisi</string>
+    <string name="note_ai_proposal_subtitle">Not önerisi:</string>
+    <string name="note_ai_accept">Kabul et</string>
+    <string name="note_ai_reject">Reddet</string>
+    <string name="note_ai_empty_input">İşlemek için not metnini girin</string>
+    <string name="note_ai_input_too_long">Not metni 100.000 karakteri aşıyor</string>
+    <string name="note_ai_stale">Not değişti. Yapay zekâ isteğini tekrar gönderin</string>
+    <string name="note_ai_invalid_result">Sunucu geçersiz bir sonuç döndürdü</string>
+    <string name="note_ai_failed">Not işlenemedi</string>
+
+    <string name="note_tags_filter_label">Filtre:</string>
+    <string name="note_tags_show_filters">Etiket filtrelerini göster</string>
+    <string name="note_tags_hide_filters">Etiket filtrelerini gizle</string>
+    <string name="note_tags_reset">Sıfırla</string>
+    <string name="note_tags_remove">%1$s etiketini filtreden çıkar</string>
+    <string name="note_tags_add_title">Etiket ekle</string>
+    <string name="note_tags_add_subtitle">Notları filtrelemek için bir etiket girin</string>
+    <string name="note_tags_name">Etiket adı</string>
+    <string name="note_tags_cancel">İptal</string>
+    <string name="note_tags_add_confirm">Ekle</string>
+    <string name="note_tags_duplicate">Bu etiket zaten seçili</string>
+    <string name="note_tags_invalid">Harf, rakam veya alt çizgiden oluşan tek bir etiket girin</string>
+    <string name="note_tags_no_results">Not bulunamadı</string>
+    <string name="note_tags_no_results_hint">Filtreleri değiştirmeyi veya sıfırlamayı deneyin</string>
+</resources>
